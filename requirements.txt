@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-openai
+langchain-ollama
+chromadb
+openai
+tiktoken
+pypdf
+faiss-cpu
+unstructured
