@@ -1,0 +1,1 @@
+# assistente-estudo-pdf-local
